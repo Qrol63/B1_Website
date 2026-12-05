@@ -1,0 +1,27 @@
+project:
+  type: website
+
+lang: en
+
+website:
+  title: "B-1 Barbarians"
+  navbar:
+    background: "#101216"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: History
+      - href: current.qmd
+        text: Current Barbarians
+      - href: notable.qmd
+        text: Notable Figures
+      - href: fallen.qmd
+        text: Fallen Barbarians
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

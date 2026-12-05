@@ -1,0 +1,35 @@
+---
+pagetitle: "B-1 Barbarians"
+---
+
+::: {.company-hero}
+[West Point · Corps of Cadets]{.company-label}
+
+# B-1 Barbarians
+
+Explore the history of Cadet Company B-1, meet today's Barbarians, and remember those who came before.
+
+[Explore the Barbarian Tree](current.qmd){.btn .tree-link}
+:::
+
+## Explore the company
+
+::: {.company-grid}
+::: {.company-card}
+### [Company History](about.qmd)
+
+Follow B-1 through yearbooks, photographs, and stories from across the years.
+:::
+
+::: {.company-card}
+### [Notable Figures](notable.qmd)
+
+Meet Barbarians whose achievements and contributions are part of the company’s story.
+:::
+
+::: {.company-card}
+### [Fallen Barbarians](fallen.qmd)
+
+A place of remembrance for members of Company B-1.
+:::
+:::

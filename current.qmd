@@ -1,0 +1,54 @@
+---
+title: "Current Barbarians"
+---
+
+## Barbarian Tree
+
+Open a platoon, then a squad, to see the cadets in that branch. The branches below illustrate the layout with sample entries.
+
+```{=html}
+<div class="company-tree">
+  <p class="tree-root">Company B-1</p>
+  <ul class="tree-branches">
+    <li>
+      <details open>
+        <summary>1st Platoon</summary>
+        <ul class="tree-branches">
+          <li>
+            <details>
+              <summary>1st Squad</summary>
+              <ul class="tree-members">
+                <li>Sample cadet A</li>
+                <li>Sample cadet B</li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>2nd Squad</summary>
+              <ul class="tree-members">
+                <li>Sample cadet C</li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>2nd Platoon</summary>
+        <ul class="tree-branches">
+          <li>
+            <details>
+              <summary>1st Squad</summary>
+              <ul class="tree-members">
+                <li>Sample cadet D</li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</div>
+```

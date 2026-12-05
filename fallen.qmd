@@ -1,0 +1,9 @@
+---
+title: "Fallen Barbarians"
+---
+
+::: {.memorial}
+We remember the members of Company B-1 who have died and honor the lives they lived.
+
+Verified memorial entries and remembrances will appear here.
+:::
